@@ -63,4 +63,4 @@ jobs:
           dataFactoryName: testdevcicd
           armTemplateFile: ARMTemplateForFactory.json
           armTemplateParametersFile: ARMTemplateParametersForFactory.json
-          additionalParameters: ci_cd_storage_accountKey=${{ secrets.TEST_DATALAKE_SECRET }}ci_cd_storage_properties_typeProperties_url=https://testclaimsstorage.dfs.core.windows.net/
+          additionalParameters: ci_cd_storage_accountKey=${{ secrets.TEST_DATALAKE_SECRET }}ci_cd_storage_properties_typeProperties_url=https://testclaimsstorage.dfs.core.windows.net/adls_2_accountKey=${{ secrets.TEST_DATALAKE_SECRET }}
