@@ -1,0 +1,16 @@
+{
+	"name": "devcicd1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "45770f2d-9cad-4dc8-b4fa-674d217b7495",
+		"tenantId": "4b087abe-6413-4588-be41-1f80a0c6dd80"
+	}
+}
